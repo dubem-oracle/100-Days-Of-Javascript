@@ -22,7 +22,6 @@ while(result > 0){
 	total += result;
 	sum =Math.floor( sum/10);
 	}
-
-
+	
 console.log(total)
 }
